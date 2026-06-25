@@ -1,6 +1,8 @@
 # More Than Mood Change
 
-Thanks for viewing the poster. Here are some supporting materials definitions for our poster Corbin et al., *More Than Mood Change* presented at the 2026 International Conference on Perception and Action in Ohmaha, Nebraska. Here we investigated how depression as measured using the Center for Epidemiologic Studies Depression Scale (CES-D Scale, https://nida.nih.gov/sites/default/files/Mental_HealthV.pdf) and physical load shape **intrapersonal** and **interpersonal** movement coordination during a joint pick-and-place task.
+If you have questions, please email: tamara.lorenz@uc.edu
+
+Thanks for viewing the poster. Here are some supporting materials definitions for our poster Corbin et al., *More Than Mood Change* presented at the 2026 International Conference on Perception and Action in Omaha, Nebraska. Here we investigated how depression as measured using the Center for Epidemiologic Studies Depression Scale (CES-D Scale, https://nida.nih.gov/sites/default/files/Mental_HealthV.pdf) and physical load shape **intrapersonal** and **interpersonal** movement coordination during a joint pick-and-place task.
 
 Coordination is quantified with recurrence quantification analysis:
 - **mdRQA** (multidimensional RQA) for each individual's *own* movement (intrapersonal).
