@@ -1,6 +1,6 @@
 # More Than Mood Change
 
-Supporting materials and a worked **recurrence-analysis glossary** for Corbin et al., *More Than Mood Change* — a study of how depression (CESD) and physical load shape **intrapersonal** and **interpersonal** movement coordination during a joint pick-and-place task.
+Thanks for viewing the poster. Here are some supporting materials definitions for our poster Corbin et al., *More Than Mood Change* presented at the 2026 International Conference on Perception and Action in Ohmaha, Nebraska. Here we investigated how depression as measured using the Center for Epidemiologic Studies Depression Scale (CES-D Scale, https://nida.nih.gov/sites/default/files/Mental_HealthV.pdf) and physical load shape **intrapersonal** and **interpersonal** movement coordination during a joint pick-and-place task.
 
 Coordination is quantified with recurrence quantification analysis:
 - **mdRQA** (multidimensional RQA) for each individual's *own* movement (intrapersonal).
@@ -53,12 +53,3 @@ The **diagonal recurrence profile** (right panel) plots recurrence at each time 
 > **maxlag and maxRR are a pair:** maxlag is the *position* of the coordination peak (who leads); maxRR is its *height* (how strong the best-lag coordination is).
 
 ---
-
-## Interpreting direction in this study
-
-- For **intrapersonal** (mdRQA), the same measures describe one person revisiting their *own* movement states: higher **%DET** = more rigid/repeating motor patterns; higher **LAM/TT** = more stalling/lingering (a candidate signature of psychomotor stalling).
-- Higher is **not** always "better." For dyadic/multivariate coordination, *looser* coupling (lower DET/RR) can sometimes be more functional for a joint task — interpret direction in light of the task, not as "more = good."
-
----
-
-*To render the figure, place the indicative panel at `figures/indicative_RQA_panel.png` (or update the image path above).*
