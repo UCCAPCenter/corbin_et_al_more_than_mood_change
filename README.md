@@ -1,4 +1,4 @@
-# More Than Mood Change
+# More Than a Mood Change: Evaluating the Impact of Depressive Symptomology on Individual and Joint-Action Social-Motor Behaviors
 
 If you have questions, please email: tamara.lorenz@uc.edu
 
