@@ -6,6 +6,12 @@ Coordination is quantified with recurrence quantification analysis:
 - **mdRQA** (multidimensional RQA) for each individual's *own* movement (intrapersonal).
 - **mdCRQA** (multidimensional cross-RQA) for coordination *between* partners (interpersonal).
 
+## Poster
+
+[![More Than Mood Change — poster preview](figures/poster.png)](figures/poster.pdf)
+
+*Click the image for the full-resolution PDF.*
+
 ---
 
 ## How to read a recurrence analysis
